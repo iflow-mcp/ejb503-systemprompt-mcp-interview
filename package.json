@@ -1,10 +1,10 @@
 {
-  "name": "systemprompt-mcp-interview",
+  "name": "@iflow-mcp/ejb503_systemprompt-mcp-interview",
   "version": "1.0.14",
   "description": "A specialized Model Context Protocol (MCP) server that enables AI-powered interview roleplay scenarios",
   "type": "module",
   "bin": {
-    "systemprompt-mcp-interview": "./build/index.js"
+    "iflow-mcp-ejb503-systemprompt-mcp-interview": "./build/index.js"
   },
   "files": [
     "build"
